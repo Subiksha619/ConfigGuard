@@ -1,0 +1,6 @@
+{
+    "app_name": "",
+    "port": 70000,
+    "environment": "staging",
+    "database_url": "mysql://localhost/configguard"
+}
